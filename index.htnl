@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-text">
+        <h1>Solusi Digital & Tech-Bites</h1>
+        <p>Kami menyediakan jasa pembuatan website profesional sekaligus asupan kopi dan cemilan untuk menemani produktivitas Anda.</p>
+        <div class="cta">
+            <a href="{{ url_for('produk') }}" class="btn-primary">Lihat Layanan</a>
+            <a href="{{ url_for('kontak') }}" class="btn-secondary">Hubungi Kami</a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500" alt="Digital Agency">
+    </div>
+</section>
+{% endblock %}
