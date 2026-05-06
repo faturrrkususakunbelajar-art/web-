@@ -1,0 +1,116 @@
+/* Variables */
+:root {
+    --primary: #2563eb;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --accent: #f59e0b;
+    --text-muted: #64748b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 10%;
+    background: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.logo { font-size: 1.5rem; font-weight: 800; color: var(--dark); }
+.logo span { color: var(--primary); }
+
+nav ul { display: flex; list-style: none; gap: 2rem; }
+nav ul li a { 
+    text-decoration: none; 
+    color: var(--dark); 
+    font-weight: 500;
+    transition: 0.3s;
+}
+nav ul li a:hover { color: var(--primary); }
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5rem 10%;
+    gap: 2rem;
+}
+
+.hero-text h1 { font-size: 3.5rem; line-height: 1.2; margin-bottom: 1.5rem; }
+.hero-text p { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem; max-width: 500px; }
+
+/* Buttons */
+.btn-primary {
+    background: var(--primary);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-secondary {
+    color: var(--dark);
+    margin-left: 1rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Forms & Cards */
+.card, .card-form {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin: 0.5rem 0 1.5rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+/* Grid for Products */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.product-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+.product-card:hover { border-color: var(--primary); transform: translateY(-5px); }
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 3rem;
+    background: white;
+    margin-top: 4rem;
+    color: var(--text-muted);
+}
